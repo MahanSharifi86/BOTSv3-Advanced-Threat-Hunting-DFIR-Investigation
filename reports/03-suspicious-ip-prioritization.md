@@ -125,6 +125,5 @@ The following limitations apply to this phase:
 The purpose of this phase was to identify, classify, and prioritize investigation targets. Final behavioral assessments and attribution decisions are addressed in the individual threat investigation sections.
 
 ---
-
-**End of Section 3 — Suspicious IP Identification & Prioritization**
+ 
   
