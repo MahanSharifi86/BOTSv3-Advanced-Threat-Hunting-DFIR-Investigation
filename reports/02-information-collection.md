@@ -95,5 +95,3 @@ The following limitations apply:
 The findings from this phase were therefore used to guide further investigation rather than to establish incident conclusions.
 
 ---
-
-**End of Section 2 — Information Collection & Investigation Scope**
