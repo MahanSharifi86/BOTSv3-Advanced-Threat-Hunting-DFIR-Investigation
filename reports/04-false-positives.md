@@ -118,5 +118,3 @@ The false-positive review reinforced several investigation principles:
 
 ---
 
-**End of Section 4 — False Positives & Benign Findings**
-  
